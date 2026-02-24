@@ -1,0 +1,171 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #121212;
+    color: #eee;
+    line-height: 1.6;
+}
+
+nav {
+    background-color: #8B0000;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: background-color 0.3s;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background: #FFD700;
+    transition: width 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav.scrolled {
+    background-color: #FFD700;
+}
+
+nav.scrolled a {
+    color: #111;
+}
+
+.section {
+    position: relative;
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: 40px auto;
+    background: linear-gradient(135deg,#222,#333);
+    border-radius: 50px 25px 50px 25px;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease-out;
+}
+
+.section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+h1, h2, h3 {
+    font-family: 'Verdana', sans-serif;
+    color: #ff4d4d;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.highlight {
+    color: #FFD700;
+    font-weight: bold;
+}
+
+.main-image {
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 15px;
+    transition: transform 0.4s ease;
+}
+
+.main-image:hover {
+    transform: scale(1.05) rotate(-1deg);
+}
+
+.side-image {
+    width: 200px;
+    float: right;
+    margin-left: 20px;
+    border-radius: 15px;
+    transition: transform 0.4s ease;
+}
+
+.side-image:hover {
+    transform: scale(1.05) rotate(-1deg);
+}
+
+.social-icons-definition {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+}
+
+.social-icons-definition li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-icons-definition img {
+    width: 40px;
+    height: 40px;
+}
+
+form input, form textarea, form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+form button {
+    background-color: #8B0000;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #FFD700;
+}
+
+.star {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle calc(2s + var(--i) * 0.2s) infinite alternate;
+}
+
+@keyframes twinkle {
+    0% {opacity:0; transform: translate(0,0);}
+    50% {opacity:1; transform: translate(-5px,-5px);}
+    100% {opacity:0; transform: translate(5px,5px);}
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    margin-top: 40px;
+    border-radius: 10px;
+}

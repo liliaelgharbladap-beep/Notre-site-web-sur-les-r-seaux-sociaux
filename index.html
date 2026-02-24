@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Réseaux Sociaux</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#definition">Définition</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#dangers">Dangers</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Accueil -->
+<section id="accueil" class="section">
+    <h1>Bienvenue sur notre site sur les <span class="highlight">réseaux sociaux</span></h1>
+    <p>Les réseaux sociaux font partie intégrante de nos vies. Ils permettent de rester connectés, de partager nos passions et de découvrir le monde. Mais <strong>ils ont aussi des impacts parfois négatifs</strong> sur notre comportement et notre quotidien.</p>
+    <img src="images.jpg" alt="Réseaux sociaux" class="main-image">
+
+    <!-- Étoiles -->
+    <div class="star" style="--i:1; top:20px; left:50px;"></div>
+    <div class="star" style="--i:2; top:40px; left:150px;"></div>
+    <div class="star" style="--i:3; top:70px; left:250px;"></div>
+    <div class="star" style="--i:4; top:100px; left:100px;"></div>
+    <div class="star" style="--i:5; top:120px; left:200px;"></div>
+    <div class="star" style="--i:6; top:50px; left:300px;"></div>
+    <div class="star" style="--i:7; top:80px; left:400px;"></div>
+    <div class="star" style="--i:8; top:130px; left:350px;"></div>
+</section>
+
+<!-- Définition -->
+<section id="definition" class="section">
+    <h2>Qu’est-ce que les réseaux sociaux ?</h2>
+    <p>Un <strong>réseau social</strong> est une plateforme en ligne permettant de communiquer, partager du contenu et interagir avec d'autres personnes dans le monde. Ils sont utilisés pour la communication, l’information et le divertissement.</p>
+
+    <h3>Quelques réseaux sociaux populaires :</h3>
+    <ul class="social-icons-definition">
+        <li>Instagram <img src="instagram.png" alt="Instagram"></li>
+        <li>TikTok <img src="tiktok.png" alt="TikTok"></li>
+        <li>Facebook <img src="facebook.png" alt="Facebook"></li>
+    </ul>
+</section>
+
+<!-- Impact -->
+<section id="impact" class="section">
+    <h2>Impact des réseaux sociaux</h2>
+    <p>Les réseaux sociaux influencent fortement nos interactions, notre perception et même notre santé mentale. Une étude <a href="https://www.statista.com/topics/1164/social-media-usage-worldwide/" target="_blank"><strong>Statista 2023</strong></a> montre que plus de 60% des jeunes utilisent Instagram et TikTok chaque jour, ce qui peut affecter leur sommeil et leurs relations.</p>
+    <p>Une autre étude <a href="https://www.pewresearch.org/internet/fact-sheet/social-media/" target="_blank"><strong>Pew Research 2022</strong></a> révèle que l’usage excessif peut entraîner de l’anxiété et une perception négative de soi. Cependant, utilisés de manière responsable, ces outils sont <strong>très bénéfiques</strong> pour la créativité et la communication.</p>
+</section>
+
+<!-- Dangers -->
+<section id="dangers" class="section">
+    <h2>Dangers et conseils</h2>
+    <img src="harcèlement.jpg" alt="Cyberharcèlement" class="side-image">
+    <p>Les risques incluent le <strong>cyberharcèlement</strong>, l’addiction et la divulgation non souhaitée d’informations personnelles.</p>
+    <ul>
+        <li>Cyberharcèlement : <a href="https://www.e-enfance.org/victimes/" target="_blank"><strong>e-Enfance</strong></a></li>
+        <li>Addiction numérique : <a href="https://www.addictaide.fr/" target="_blank"><strong>Addict’Aide</strong></a></li>
+    </ul>
+    <p>Conseils : <strong>limitez le temps d’écran</strong>, configurez vos paramètres de confidentialité, et parlez avec un adulte ou un professionnel si vous rencontrez des problèmes.</p>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section">
+    <h2>Contact et ressources</h2>
+    <form>
+        <label for="name">Êtes-vous victime de cyberharcèlement ? Nous pouvons vous aider :</label><br>
+        <input type="text" id="name" name="name" placeholder="Votre nom"><br>
+        <label for="email">Email :</label><br>
+        <input type="email" id="email" name="email" placeholder="Votre email"><br>
+        <label for="message">Message :</label><br>
+        <textarea id="message" name="message" placeholder="Décrivez votre situation ou votre question"></textarea><br>
+        <button type="submit">Envoyer</button>
+    </form>
+    <ul>
+        <li><a href="https://www.e-enfance.org/victimes/" target="_blank"><strong>Cyberharcèlement</strong></a></li>
+        <li><a href="https://www.addictaide.fr/" target="_blank"><strong>Addiction numérique</strong></a></li>
+    </ul>
+</section>
+
+<footer>
+    <p>&copy; 2026 TP TECHNO - Tous droits résservés</p>
+</footer>
+
+<script>
+// FADE IN ON SCROLL
+const sections = document.querySelectorAll('.section');
+function revealSections() {
+    sections.forEach(section => {
+        const top = section.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+        if(top < windowHeight - 100) {
+            section.classList.add('show');
+        }
+    });
+}
+window.addEventListener('scroll', revealSections);
+revealSections();
+
+// MENU COULEUR AU SCROLL
+const nav = document.querySelector('nav');
+window.addEventListener('scroll', () => {
+    if(window.scrollY > 50) {
+        nav.classList.add('scrolled');
+    } else {
+        nav.classList.remove('scrolled');
+    }
+});
+</script>
+
+</body>
+</html>
